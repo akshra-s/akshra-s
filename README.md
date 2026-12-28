@@ -69,6 +69,13 @@ An AI-powered chat application with multiple conversations and persistent chat h
 </p>
 
 
+## 🐍 Contribution activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/akshra-s/akshra-s/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation"/>
+</p>
+
+
 ## 🤝 Leadership & volunteering
 
 **Director, Literacy Support — DRISHTI**
