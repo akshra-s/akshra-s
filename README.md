@@ -60,12 +60,14 @@ An AI-powered chat application with multiple conversations and persistent chat h
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mongodb,mysql,cpp,git,github,vscode&perline=7&theme=dark"/>
 </p>
 
+
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akshra-s&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=E5EE4E&icon_color=A21517&text_color=FFFFFF"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshra-s&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=E5EE4E&text_color=FFFFFF"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=akshra-s&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=E5EE4E&icon_color=A21517&text_color=FFFFFF" alt="GitHub stats"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=akshra-s&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=E5EE4E&text_color=FFFFFF" alt="Top languages"/>
 </p>
+
 
 ## 🤝 Leadership & volunteering
 
